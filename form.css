@@ -1,0 +1,40 @@
+form {
+        position: relative;
+        top:15px;
+      
+    }
+    body{
+        background-image: url(https://lh4.googleusercontent.com/proxy/_vnFRD6Y3S0m9EkG_9Ha8_ABBEGHqtcLrgWctk8woj1lpLzgNq_6QyXFpEdTlWVa7r2OFo20X5a-PUR-vmadGjhnp-1_5uOU7Fn1gQS-o7yk6A);
+        background-repeat: no-repeat;
+        background-size: cover;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    }
+
+    td {
+      padding: 8px;
+    }
+
+    label {
+      display:inline-block;
+      width: 120px;   
+      font-size: 20px;
+      
+    }
+
+    input {
+      width: 300px;   
+      padding: 10px;
+      border-radius: 5px;
+      background-color:rgb(225, 220, 220);
+    }
+    button{
+        padding:5px 20px 5px 20px;
+        border-radius: 5px;
+        background-color: rgb(101, 99, 226);
+
+    }
+    #btn{
+        text-decoration: none;
+        color: white;
+        font-size: 15px;
+    }
