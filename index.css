@@ -1,0 +1,19 @@
+
+        body{
+            background-image: url(https://static.vecteezy.com/system/resources/thumbnails/017/188/879/small/geometric-dark-background-with-gradient-shapes-composition-good-for-posters-design-illustration-vector.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        .img1{
+            width:40%;
+            height: 40%;
+            position:relative;
+            top:50px;
+            left:500px;
+        }
+        .img2{
+            width:40%;
+            height: 40%;
+            position: relative;
+            left:500px;
+        }

@@ -1,0 +1,28 @@
+#btn,#lo{
+        color: white;
+        font-size: 15px;
+        color:black;
+        background-color: yellowgreen;
+        padding: 10px;
+        border-radius: 5px;
+        position:relative;
+        left:30px;
+        bottom:100px;
+        cursor: pointer;
+    }
+    div{
+        position:relative;
+        left:400px;
+        top:100px;
+    }
+    a{
+        text-decoration: none;
+        color:black;
+    }
+    body{
+        background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20250205/pngtree-soft-pastel-floral-design-light-blue-background-image_16896113.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+
